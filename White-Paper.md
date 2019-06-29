@@ -369,17 +369,32 @@ These nodes are the backbone of the present and future services offer on the MIR
 network, giving the early investor opportunity to generate more from the network.
 
 ### Mire Spec 
-<br>Ticker: MIRE
-<br>Maximum Coin Supply: 300.000.000 MIRE
-<br>Premine: 30.000.000 MIRE
-<br>PoW Phase Period: 2-1440
-<br>PoS Phas Period: starting from blocks 1441
-<br>Block Size: 4MB
-<br>Block Time: 1 minute ( Diff Re-targeting ever block)
-<br>POS Collateral: 2500 MIRE
-<br>MN Collateral: 100000 MIRE
-<br>Reward Maturity confirmation: 120Blocks (+/- 2hours)
-<br>Transaction Send Eligibility: 6Blocks (+/- 6minutes)
+<table>
+<th>Specification</th><th>Description</th><th>Status</th>
+<tr><td>Algorithm</td><td>Quark</td><td></td></tr>
+<tr><td>Block Time</td><td>60 Seconds</td><td></td></tr>
+<tr><td>Block Size</td><td>4 MB</td><td></td></tr>
+<tr><td>Block PerDay</td><td>+/- 1440 Blocks</td><td></td></tr>
+<tr><td>Difficulty Retargeting</td><td>Every Block</td><td></td></tr>
+<tr><td>Ticker</td><td>MIRE</td><td></td></tr>
+<tr><td>Address Prefixes</td><td>M</td><td></td></tr>
+<tr><td>Transactions per second</td><td>173 TPS (current theoretical maximum)</td><td></td></tr>
+<tr><td>Quantity per transaction</td><td>100Kb ( 677 Txs )</td><td></td></tr>
+<tr><td>Type</td><td>POS + Masternode</td><td></td></tr>
+<tr><td>Max Coin Supply (PoW Phase)</td><td>30.000.001 MIRE</td><td>Completed</td></tr>
+<tr><td>Max Coin Supply (PoS+MN Phase)</td><td>300.000.000 MIRE</td><td>Ongoing</td></tr>
+<tr><td>Premine</td><td>30.000.000 MIRE</td><td></td></tr>
+<tr><td>Collateral POS</td><td>2.500 MIRE</td><td></td></tr>
+<tr><td>Collateral Masternode</td><td>100.000 MIRE</td><td></td></tr>
+<tr><td>Reward POS</td><td>10% rewards</td><td></td></tr>
+<tr><td>Reward Masternode</td><td>87% rewards</td><td></td></tr>
+<tr><td>Dev Fee</td><td>3% rewards</td><td></td></tr>
+<tr><td>Transaction Send Eligibility</td><td>6 Blocks (+/- 6 Minutes)</td><td></td></tr>
+<tr><td>Maturity Confirms for POS</td><td>120 Blocks (+/- 120 Minutes)</td><td></td></tr>
+<tr><td>Maturity Eligibility for POS</td><td>60 Blocks (+/- 60 Minutes)</td><td></td></tr>
+<tr><td>Port</td><td>24519</td><td></td></tr>
+<tr><td>RPC Port</td><td>24520</td><td></td></tr>
+</table>
 
 <br>Block Reward/years
 <br>1: 30 MIRE/Block
